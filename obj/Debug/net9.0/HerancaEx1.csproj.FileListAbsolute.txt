@@ -1,0 +1,14 @@
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\bin\Debug\net9.0\HerancaEx1.exe
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\bin\Debug\net9.0\HerancaEx1.deps.json
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\bin\Debug\net9.0\HerancaEx1.runtimeconfig.json
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\bin\Debug\net9.0\HerancaEx1.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\bin\Debug\net9.0\HerancaEx1.pdb
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\HerancaEx1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\HerancaEx1.AssemblyInfoInputs.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\HerancaEx1.AssemblyInfo.cs
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\HerancaEx1.csproj.CoreCompileInputs.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\HerancaEx1.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\refint\HerancaEx1.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\HerancaEx1.pdb
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\HerancaEx1.genruntimeconfig.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\HerancaEx1\obj\Debug\net9.0\ref\HerancaEx1.dll
